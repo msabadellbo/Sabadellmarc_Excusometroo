@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Excusómetro Molón</title>
+  <link rel="stylesheet" href="estils.css">
+</head>
+<body>
+  <header>
+    <h1>EXCUSÓMETRO MOLÓN</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="#archivo">Archivo de casos</a>
+      <a href="paginas/expediente.html">Expediente X-404</a>
+      <a href="#formulario">Enviar excusa</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="panel-estado">
+      <div class="dato-estado">
+        <h3>Sistema</h3>
+        <p>Operativo (con reservas)</p>
+      </div>
+      <div class="dato-estado">
+        <h3>Credibilidad</h3>
+        <p>12% y bajando</p>
+      </div>
+      <div class="dato-estado">
+        <h3>Cafés consumidos</h3>
+        <p>14 tazas en la última guardia</p>
+      </div>
+    </section>
+
+    <section id="archivo">
+      <h2>Archivo de casos</h2>
+
+      <article class="caso">
+        <h3>Caso X-404: El router que se fue de vacaciones</h3>
+        <figure>
+          <img src="img/router.svg" alt="Router apagado justo antes de entregar la práctica">
+          <figcaption>Evidencia inicial del corte de conexión a las 23:59.</figcaption>
+        </figure>
+        <p>La red cayó exactamente dos minutos antes de cerrar la entrega.</p>
+        <a href="paginas/expediente.html">Ver expediente completo</a>
+      </article>
+
+      <article class="caso">
+        <h3>Caso T-108: El autobús que cambió de dimensión</h3>
+        <figure>
+          <img src="img/reloj.svg" alt="Parada de autobús vacía a primera hora de la mañana">
+          <figcaption>El transporte tardó 55 minutos en un trayecto de 15.</figcaption>
+        </figure>
+        <p>Llegada tarde con billete validado y cara de sueño.</p>
+      </article>
+
+      <article class="caso">
+        <h3>Caso G-007: Reinicio forzado del sistema</h3>
+        <figure>
+          <img src="img/pantalla.svg" alt="Pantalla mostrando actualización del sistema al 99 por ciento">
+          <figcaption>Actualización inesperada bloqueando el equipo.</figcaption>
+        </figure>
+        <p>El ordenador decidió actualizarse justo al guardar el documento.</p>
+      </article>
+    </section>
+
+    <section id="formulario">
+      <h2>Registrar nueva excusa</h2>
+      <form action="recibida.html" method="get" class="form-excusa">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" name="correo" required>
+
+        <label for="tipo">Tipo de excusa</label>
+        <select id="tipo" name="tipo" required>
+          <option value="">Elige una opción</option>
+          <option value="internet">Fallo de internet</option>
+          <option value="transporte">Retraso de transporte</option>
+          <option value="tecnico">Problema técnico</option>
+        </select>
+
+        <fieldset>
+          <legend>Urgencia</legend>
+          <label><input type="radio" name="urgencia" value="baja" checked> Baja</label>
+          <label><input type="radio" name="urgencia" value="media"> Media</label>
+          <label><input type="radio" name="urgencia" value="alta"> Alta</label>
+        </fieldset>
+
+        <label><input type="checkbox" name="confirmo" value="si" required> Confirmo que es una excusa original</label>
+
+        <label for="detalles">Detalles</label>
+        <textarea id="detalles" name="detalles" rows="4" required></textarea>
+
+        <button type="submit">Enviar excusa</button>
+      </form>
+    </section>
+  </main>
+
+  <aside class="aviso-sistema">
+    Aviso: revisa bien los datos antes de enviar.
+  </aside>
+</body>
+</html>
+<figure>
+  <img src="img/router.svg" alt="Icono de router sin conexión">
+  <figcaption>Corte de red detectado justo antes de entregar.</figcaption>
+</figure>
